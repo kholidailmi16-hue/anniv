@@ -4,8 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anniversary D & K</title>
+  <title>Anniversary Dzefry & Kholida</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,600&family=Nunito:wght@400;600&display=swap"
     rel="stylesheet">
@@ -19,15 +20,8 @@
       --teks: #FBEFF1;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0
-    }
-
-    html {
-      scroll-behavior: smooth
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0 }
+    html { scroll-behavior: smooth }
 
     body {
       background: var(--malam);
@@ -37,11 +31,7 @@
       overflow-x: hidden
     }
 
-    h1,
-    h2,
-    .surat-isi {
-      font-family: 'Cormorant Garamond', Georgia, serif
-    }
+    h1, h2, .surat-isi { font-family: 'Cormorant Garamond', Georgia, serif }
 
     section {
       padding: 88px 24px;
@@ -58,15 +48,9 @@
       margin-bottom: 12px
     }
 
-    .sub {
-      color: var(--emas);
-      margin-bottom: 40px
-    }
+    .sub { color: var(--emas); margin-bottom: 40px }
 
-    :focus-visible {
-      outline: 3px solid var(--emas);
-      outline-offset: 3px
-    }
+    :focus-visible { outline: 3px solid var(--emas); outline-offset: 3px }
 
     /* HERO */
     .hero {
@@ -76,8 +60,17 @@
       justify-content: center;
       align-items: center;
       position: relative;
+      overflow: hidden;
       max-width: none;
       background: radial-gradient(ellipse at 50% 30%, var(--malam2), var(--malam) 70%)
+    }
+
+    .hero .judul {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.2rem, 4vw, 1.8rem);
+      color: var(--emas);
+      margin-bottom: 8px
     }
 
     .hero h1 {
@@ -111,9 +104,7 @@
       justify-content: center
     }
 
-    .hitung div {
-      min-width: 70px
-    }
+    .hitung div { min-width: 70px }
 
     .hitung b {
       display: block;
@@ -123,10 +114,7 @@
       font-weight: 500
     }
 
-    .hitung span {
-      font-size: .85rem;
-      opacity: .8
-    }
+    .hitung span { font-size: .85rem; opacity: .8 }
 
     .hati {
       position: absolute;
@@ -137,19 +125,9 @@
     }
 
     @keyframes naik {
-      0% {
-        transform: translateY(0);
-        opacity: 0
-      }
-
-      15% {
-        opacity: .7
-      }
-
-      100% {
-        transform: translateY(-110vh);
-        opacity: 0
-      }
+      0% { transform: translateY(0); opacity: 0 }
+      15% { opacity: .7 }
+      100% { transform: translateY(-110vh); opacity: 0 }
     }
 
     .turun {
@@ -179,15 +157,9 @@
       background: rgba(255, 255, 255, .04)
     }
 
-    figure:nth-child(2) {
-      border-radius: 14px 14px 140px 140px
-    }
+    figure:nth-child(2) { border-radius: 14px 14px 140px 140px }
 
-    figure span {
-      padding: 20px;
-      color: var(--emas);
-      font-size: .9rem
-    }
+    figure span { padding: 20px; color: var(--emas); font-size: .9rem }
 
     figure img {
       position: absolute;
@@ -222,9 +194,7 @@
       transition: transform .2s
     }
 
-    .amplop:hover {
-      transform: scale(1.04)
-    }
+    .amplop:hover { transform: scale(1.04) }
 
     .surat {
       display: none;
@@ -237,37 +207,16 @@
       text-align: left
     }
 
-    .surat.buka {
-      display: block;
-      animation: muncul .7s ease both
-    }
+    .surat.buka { display: block; animation: muncul .7s ease both }
 
     @keyframes muncul {
-      from {
-        opacity: 0;
-        transform: translateY(24px) rotate(-1deg)
-      }
-
-      to {
-        opacity: 1;
-        transform: none
-      }
+      from { opacity: 0; transform: translateY(24px) rotate(-1deg) }
+      to { opacity: 1; transform: none }
     }
 
-    .surat-isi {
-      font-size: 1.35rem;
-      line-height: 1.8
-    }
-
-    .surat-isi p+p {
-      margin-top: 1em
-    }
-
-    .ttd {
-      margin-top: 1.4em;
-      text-align: right;
-      font-style: italic
-    }
+    .surat-isi { font-size: 1.35rem; line-height: 1.8 }
+    .surat-isi p + p { margin-top: 1em }
+    .ttd { margin-top: 1.4em; text-align: right; font-style: italic }
 
     /* ALASAN */
     .alasan {
@@ -288,10 +237,7 @@
       transition: background .25s
     }
 
-    .alasan button.terbuka {
-      background: var(--mawar);
-      color: #fff
-    }
+    .alasan button.terbuka { background: var(--mawar); color: #fff }
 
     footer {
       padding: 60px 24px 80px;
@@ -305,7 +251,6 @@
       font-style: italic;
       color: var(--blush)
     }
-
 
     /* TOMBOL MELAYANG (musik & tema) */
     .alat {
@@ -348,15 +293,8 @@
     }
 
     @keyframes denyut {
-
-      0%,
-      100% {
-        transform: scale(1)
-      }
-
-      50% {
-        transform: scale(1.07)
-      }
+      0%, 100% { transform: scale(1) }
+      50% { transform: scale(1.07) }
     }
 
     .tabir {
@@ -373,10 +311,7 @@
       overflow: hidden
     }
 
-    .tabir.buka {
-      display: flex;
-      animation: muncul .6s ease both
-    }
+    .tabir.buka { display: flex; animation: muncul .6s ease both }
 
     .tabir h3 {
       font-family: 'Cormorant Garamond', serif;
@@ -407,15 +342,12 @@
       cursor: pointer
     }
 
-    #ya {
-      background: var(--mawar);
-      color: #fff
-    }
+    #ya { background: var(--mawar); color: #fff }
 
     #tidak {
       background: transparent;
       color: var(--teks);
-      border: 1px solid rgba(255, 255, 255, .4);
+      border: 1px solid var(--teks);
       transition: transform .25s
     }
 
@@ -449,9 +381,7 @@
     }
 
     @keyframes jatuh {
-      to {
-        transform: translateY(110vh) rotate(360deg)
-      }
+      to { transform: translateY(110vh) rotate(360deg) }
     }
 
     /* TEMA TERANG (mawar muda) */
@@ -465,41 +395,20 @@
     }
 
     [data-tema="terang"] .amplop,
-    [data-tema="terang"] .surat {
-      background: #fff
-    }
+    [data-tema="terang"] .surat { background: #fff }
 
-    [data-tema="terang"] figcaption {
-      color: #fff
-    }
-
-    [data-tema="terang"] .alat button {
-      background: rgba(255, 255, 255, .85)
-    }
-
-    [data-tema="terang"] .alasan button.terbuka {
-      color: #fff
-    }
+    [data-tema="terang"] figcaption { color: #fff }
+    [data-tema="terang"] .alat button { background: rgba(255, 255, 255, .85) }
+    [data-tema="terang"] .alasan button.terbuka { color: #fff }
 
     @media (prefers-reduced-motion:reduce) {
-      * {
-        animation: none !important;
-        transition: none !important
-      }
-
-      .hati {
-        display: none
-      }
-
-      .kejutan-btn {
-        animation: none !important
-      }
+      * { animation: none !important; transition: none !important }
+      .hati { display: none }
     }
   </style>
 </head>
 
 <body>
-
 
   <!-- ============ TOMBOL MUSIK & TEMA ============ -->
   <!-- Taruh file lagu di folder yang sama, beri nama musik.mp3 -->
@@ -511,15 +420,16 @@
 
   <!-- ============ 1. HERO ============ -->
   <section class="hero" id="atas">
-    <h1><span>Happy Anniversary</span></h1>
-    <p class="kalimat">sayanggkuu Terima kasih yaa sudah memilih bertahan dan menyayangiku selama..</p>
+    <p class="judul">Happy Anniversary</p>
+    <h1><span id="dzefry">Dzefry</span><span class="dan">&amp;</span><span id="kholida">Kholida</span></h1>
+    <p class="kalimat">Sayangkuu, terima kasih ya sudah memilih bertahan dan menyayangiku selama...</p>
     <div class="hitung" aria-live="polite">
       <div><b id="tahun">1</b><span>tahun</span></div>
       <div><b id="bulan">0</b><span>bulan</span></div>
       <div><b id="hari">0</b><span>hari</span></div>
       <div><b id="jam">0</b><span>jam</span></div>
     </div>
-    
+    <a class="turun" href="#foto">Gulir ke bawah ↓</a>
   </section>
 
   <!-- ============ 2. FOTO ============ -->
@@ -553,13 +463,13 @@
     <button class="amplop" id="tombolSurat" aria-expanded="false" aria-controls="isiSurat">✉ Buka surat</button>
     <div class="surat" id="isiSurat">
       <div class="surat-isi">
-        <p>Untuk kamu, orang yang paling kusayang,</p>
+        <p>Untuk <span id="untukNama">kamu</span>, orang yang paling kusayang,</p>
         <p>Aku tidak pernah menyangka hari-hari biasa bisa terasa istimewa hanya karena ada kamu di dalamnya. Kamu
           membuat hal-hal kecil jadi berarti.</p>
         <p>Terima kasih sudah sabar, sudah tertawa bersamaku, dan sudah tetap tinggal di hari-hari yang tidak mudah. Aku
           bersyukur kita saling menemukan.</p>
         <p>Semoga tahun-tahun berikutnya kita terus saling menjaga. Aku mau melaluinya bersamamu.</p>
-        <p class="ttd">Yang selalu menyayangimu,<br><span id="ttdNama">Aku</span></p>
+        <p class="ttd">Yang selalu menyayangimu,<br><span id="ttdNama">Kholida</span></p>
       </div>
     </div>
   </section>
@@ -595,9 +505,9 @@
 
   <script>
     /* ============ UBAH BAGIAN INI SAJA ============ */
-    const NAMA_PACAR = "Sayang";          // nama pacarmu
-    const NAMA_KAMU = "Aku";             // namamu
-    const TANGGAL_JADIAN = "2024-11-21T00:00:00"; // format: TAHUN-BULAN-TANGGAL
+    const NAMA_PACAR = "Dzefry";
+    const NAMA_KAMU = "Kholida";
+    const TANGGAL_JADIAN = "2025-12-06T00:00:00"; // format: TAHUN-BULAN-TANGGAL
     const ALASAN = [
       "Senyummu membuat hariku lebih ringan.",
       "Kamu mendengarkan, bahkan saat aku hanya mengeluh.",
@@ -608,8 +518,9 @@
     ];
     /* ================================================ */
 
-    document.getElementById('namaKamu').textContent = NAMA_PACAR;
-    document.getElementById('namaAku').textContent = NAMA_KAMU;
+    document.getElementById('dzefry').textContent = NAMA_PACAR;
+    document.getElementById('kholida').textContent = NAMA_KAMU;
+    document.getElementById('untukNama').textContent = NAMA_PACAR;
     document.getElementById('ttdNama').textContent = NAMA_KAMU;
 
     // Hitung waktu bersama
@@ -673,7 +584,7 @@
     tTema.addEventListener('click', () => {
       const terang = document.documentElement.dataset.tema === 'terang';
       document.documentElement.dataset.tema = terang ? '' : 'terang';
-      tTema.setAttribute('aria-pressed', !terang);
+      tTema.setAttribute('aria-pressed', String(!terang));
       tTema.textContent = terang ? '☀' : '☾';
     });
 
@@ -694,6 +605,8 @@
     }
     document.getElementById('tombolKejutan').addEventListener('click', () => { tabir.classList.add('buka'); ya.focus(); });
     document.getElementById('tutup').addEventListener('click', () => tabir.classList.remove('buka'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') tabir.classList.remove('buka'); });
+
     // Tombol "Nggak" menghindar
     function lari() {
       const x = (Math.random() - .5) * Math.min(window.innerWidth - 160, 320), y = (Math.random() - .5) * 160;
