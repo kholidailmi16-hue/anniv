@@ -65,28 +65,12 @@
       background: radial-gradient(ellipse at 50% 30%, var(--malam2), var(--malam) 70%)
     }
 
-    .hero .judul {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-size: clamp(1.2rem, 4vw, 1.8rem);
-      color: var(--emas);
-      margin-bottom: 8px
-    }
-
     .hero h1 {
       font-size: clamp(3rem, 13vw, 8rem);
       font-style: italic;
       font-weight: 600;
       line-height: 1.05;
       color: var(--blush)
-    }
-
-    .hero .dan {
-      display: block;
-      font-size: .35em;
-      color: var(--emas);
-      font-weight: 400;
-      margin: .1em 0
     }
 
     .hero p.kalimat {
@@ -138,30 +122,42 @@
       text-decoration: none
     }
 
-    /* FOTO */
+    /* FOTO (polaroid) */
     .galeri {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 22px
+      gap: 38px 24px;
+      padding: 10px
     }
 
     figure {
+      background: #fff;
+      padding: 14px 14px 0;
+      border-radius: 4px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .45);
+      transform: rotate(-3deg);
+      transition: transform .3s;
+      display: flex;
+      flex-direction: column
+    }
+
+    figure:nth-child(2) { transform: rotate(2deg) }
+    figure:nth-child(3) { transform: rotate(-1.5deg) }
+    figure:hover { transform: rotate(0) scale(1.04) }
+
+    .foto {
       position: relative;
-      aspect-ratio: 3/4;
-      border: 2px dashed rgba(233, 201, 143, .55);
-      border-radius: 140px 140px 14px 14px;
-      overflow: hidden;
+      aspect-ratio: 1/1;
+      background: #f3e6e9;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(255, 255, 255, .04)
+      overflow: hidden
     }
 
-    figure:nth-child(2) { border-radius: 14px 14px 140px 140px }
+    .foto span { color: #9A6A1F; font-size: .85rem; padding: 12px }
 
-    figure span { padding: 20px; color: var(--emas); font-size: .9rem }
-
-    figure img {
+    .foto img {
       position: absolute;
       inset: 0;
       width: 100%;
@@ -170,15 +166,12 @@
     }
 
     figcaption {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      padding: 14px;
-      background: linear-gradient(transparent, rgba(43, 18, 48, .85));
-      font-style: italic;
+      color: #4A2230;
+      text-align: center;
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.15rem
+      font-style: italic;
+      font-size: 1.25rem;
+      padding: 18px 8px 22px
     }
 
     /* SURAT */
@@ -397,7 +390,6 @@
     [data-tema="terang"] .amplop,
     [data-tema="terang"] .surat { background: #fff }
 
-    [data-tema="terang"] figcaption { color: #fff }
     [data-tema="terang"] .alat button { background: rgba(255, 255, 255, .85) }
     [data-tema="terang"] .alasan button.terbuka { color: #fff }
 
@@ -420,8 +412,7 @@
 
   <!-- ============ 1. HERO ============ -->
   <section class="hero" id="atas">
-    <p class="judul">Happy Anniversary</p>
-    <h1><span id="dzefry">Dzefry</span><span class="dan">&amp;</span><span id="kholida">Kholida</span></h1>
+    <h1>Happy Anniversary</h1>
     <p class="kalimat">Sayangkuu, terima kasih ya sudah memilih bertahan dan menyayangiku selama...</p>
     <div class="hitung" aria-live="polite">
       <div><b id="tahun">1</b><span>tahun</span></div>
@@ -435,48 +426,132 @@
   <!-- ============ 2. FOTO ============ -->
   <section id="foto">
     <h2>Potongan cerita kita</h2>
-    <p class="sub">Momen yang selalu ingin kuulang.</p>
+    <p class="sub">??????????????.</p>
     <div class="galeri">
       <!-- Ganti nama file di src dengan fotomu. Kalau file belum ada, kotak kosong ini tetap tampil. -->
       <figure>
-        <span>Taruh foto di sini<br>(foto1.jpg)</span>
-        <img src="foto1.jpg" alt="Foto kenangan kami 1" onerror="this.remove()">
-        <figcaption>Pertama kali kita bertemu</figcaption>
+        <div class="foto">
+          <!-- <span>Taruh foto di sini<br>(foto1.jpg)</span> -->
+          <img src="foto1.jpg" alt="Foto kenangan kami 1" onerror="this.remove()">
+        </div>
+        <figcaption>???????????????</figcaption>
       </figure>
       <figure>
-        <span>Taruh foto di sini<br>(foto2.jpg)</span>
-        <img src="foto2.jpg" alt="Foto kenangan kami 2" onerror="this.remove()">
-        <figcaption>Hari favoritku bersamamu</figcaption>
+        <div class="foto">
+          <!-- <span>Taruh foto di sini<br>(foto2.jpg)</span> -->
+          <img src="foto2.jpg" alt="Foto kenangan kami 2" onerror="this.remove()">
+        </div>
+        <figcaption>???????????????</figcaption>
       </figure>
       <figure>
-        <span>Taruh foto di sini<br>(foto3.jpg)</span>
-        <img src="foto3.jpg" alt="Foto kenangan kami 3" onerror="this.remove()">
-        <figcaption>Kita yang sekarang</figcaption>
+        <div class="foto">
+          <!-- <span>Taruh foto di sini<br>(foto3.jpg)</span> -->
+          <img src="foto3.jpg" alt="Foto kenangan kami 3" onerror="this.remove()">
+        </div>
+        <figcaption>???????????????</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ============ 3. SURAT ============ -->
+  <!-- ============ 3. SURAT (About You) ============ -->
   <section id="surat">
     <h2>Ada surat untukmu</h2>
-    <p class="sub">Ketuk untuk membukanya.</p>
+    <p class="sub">About You</p>
     <button class="amplop" id="tombolSurat" aria-expanded="false" aria-controls="isiSurat">✉ Buka surat</button>
     <div class="surat" id="isiSurat">
       <div class="surat-isi">
         <p>Untuk <span id="untukNama">kamu</span>, orang yang paling kusayang,</p>
-        <p>Aku tidak pernah menyangka hari-hari biasa bisa terasa istimewa hanya karena ada kamu di dalamnya. Kamu
-          membuat hal-hal kecil jadi berarti.</p>
-        <p>Terima kasih sudah sabar, sudah tertawa bersamaku, dan sudah tetap tinggal di hari-hari yang tidak mudah. Aku
-          bersyukur kita saling menemukan.</p>
-        <p>Semoga tahun-tahun berikutnya kita terus saling menjaga. Aku mau melaluinya bersamamu.</p>
+        <p>JUJUR seperti biasa Aku tidak pernah menyangka hari-hari biasa yang kita lakukan seperti VC, main game,
+          curhat,nonton film akan menjadi sebuah benih cinta yang menghantarkan kita sampai dititik ini.</p>
+        <p> Sedari awal aku menyukaimu karena perhatian km berikan walau pada saat itu kita cuman hanya sebatas teman,
+          dan entah knpa aku merasa nyaman curhat semua hal ke km, mungkin karena km tidak pernah menghakimi aku, dan
+          mendengarkan semua curhatanku dengan baik,
+          jujur aku merasa heran kenapa ada orang yang benar benar tertarik mendengarkan curhatanku walau hanya sebatas
+          teman, keknya kita emang udah jodoh dehh wleeee..</p>
+        <p>aku mulai memberikan sedikit perhatian juga ke km, tapi kek ditepis tarus tuh hiks.., iya iya tauu gk mau
+          sama aku. Trus aku memberanikan diri lagi untuk mengkodei km beberapa kali, karena aku rasa NI ORANG SUKA GWH
+          DEH GK MUNGKIN GK
+          dan akhirnya kita berani membicarakan di tgl 6 itu, jujurrr nih sayang, karena aku sayang kmu perrii muachh
+          jadi dari awal aku bilang ke km kalo aku itu moodyan, suka marah marah gk jelas, dll, kenapa aku bilang duluan
+          sama km karena aku gk mau nyakitin km dan bikin kamu kecewa sayangkuuu (base on sebelumnya)
+          dan jawaban kamu yang akan selalu aku ingat adalah "i'll do my best" AND YOU ALWAYS DO THE BEST sampai saat
+          ini, walau nyebelin 🙄.</p>
+        <p> Mungkin awalnya asing km memanggilku dengan sebutan sayang tapi kata pertama itu BIKIN AKU SALTING TERUS
+          ANJIRT KEK ORANG GILA AKU SENYAM SENYUM SORANG DIGAWIAN. Dengan berjalannya waktu km selalu memberikan
+          perhatian terus ke aku yang dimana malah aku yang asing dengan perlakuan itu (harap maklum), dan km berhasil
+          membuat aku percaya sama kam dengan semua yang pernah kita lakukan
+          berbicara semau kita, berinteraksi semau kita, aku merasa bebas sama kamu sayang, semoga kamu merasakan
+          kebebasan itu juga sama aku (klo gk ayo kita komunikasikan sini).
+        </p>
+        <p>Sayanggku aku juga menyadari kok begitu sayangnya kamu sama aku dengan semua pengorbanan waktu, uang, tenaga
+          yang diberikan dan usahakan untuk ku apalagi saat aku kerja, terima kasih sayangku i never forget that
+          <br><br> Dalam satu tahun ini juga kita ada melakukan pertengkaran yang dimana dari sana kita menjadi lebih
+          saling mengerti satu sama lain, jujur untukku itu adalah hal yang berat karena menurutku aku blm selesai
+          dengan diriku sendiri
+          but AKU GK TEGA LIAT KAMU jadi aku memilih untuk tetap melanjutkan hubungan ini karena nanti aku akn nyakitin
+          kam dengan egoku, keciaann bububbb udah bersusah payah mempertahankan WOFFFYUUU. </p>
+        <p>Ada saat" dimana aku kepikiran sama kamu terus dan kangen banget sama kamu tapi aku gk bisa
+          mengkomunikasikannya sama km yang berakhir membuat kam bingung dengan prilaku aku dan bahkan aku sempat
+          meminta putus karena aku terlalu "terobsesi" sama km SECINTA ITU AKU SAMA KM LOHHH</p>
+
+        <p>Mungkin itu sajaa yahh akhir sesi ini, why aku mau mau nerima km sekrang dan kedepannya? KARENA semenjak
+          kenal sama kam aku mulai bisa menerima diriku dan aku bisa menyingkirkan pikiran" yg tidak baik, dan km bisa
+          menjadi sosok teman, pacar, ayah, kakak, supir, koki, skiater, ustad, ojek pribadi, tukang, pria
+          simpananku,dan lainnya untukku, dan AKU MERASA KALO SAMA KAM KEDEPANNYA BAKALAN LEBIH SERU anddd always i said
+          BIG TERIMA KASIH UNTUK SEMUA YANG KM BERIKAN UNTUK AKU, sudah sabar, sudah tertawa bersamaku, dan sudah tetap
+          membersamai aku sampai saat ini THANKSS.
+          .</p>
+        <p>Sayang.. kalo ada apa-apa bilang sama aku yaa, aku juga pasangan kamu sayang, ayok kita komunikasikan
+          semuanya, aku juga mau kamu merasa nyaman dengan aku, Semoga tahun-tahun berikutnya kita terus saling menjaga.
+          Aku mau melaluinya bersamamu.</p>
         <p class="ttd">Yang selalu menyayangimu,<br><span id="ttdNama">Kholida</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3b. SURAT (About Me) ============ -->
+  <section id="tentang">
+    <h2>Tentang aku</h2>
+    <p class="sub">About Me</p>
+    <button class="amplop" id="tombolTentang" aria-expanded="false" aria-controls="isiTentang">✉ Buka surat</button>
+    <div class="surat" id="isiTentang">
+      <div class="surat-isi">
+
+        <p>Aku buat ini biar kamu bisa lebih memahami aku jika kamu bingung knpa aku begini dan begitu</p>
+        <p>okeyy jadi aku adalah perempuan yang memiliki 4 vase dalam satu bulannya, kadang aku suka marah-marah, suka
+          tiba-tiba sange, halus perasaan, dan kadang bersemangat layaknya anak kecil, yaa selengkapnya kamu cari tau
+          sendiri sana di google.</p>
+        <p>Latar Belakang aku : <br>
+          kenpa akuu bicara latar belakang karena ini berpengaruh dengan prilaku aku sayang,<br>
+          jadi dulu saat masih ada papah aku, aku sama mma aku itu udh sering berantem, nahh jadi pendiam dh tu gwh,
+          trus papahku gone, trus mma ku mulai buka warung lah tu, aku disuruh untuk jagain warung dengan keadaan tidak
+          boleh mengeluh.. jadi aku tersiksa selama beberapa tahun itu, jadi semenjak itu aku jadi jarang komunikasi,
+          mkanya skill komunikasi aku itu buruk dan sulit mau bilang apa yang aku rasakan jadi harap maklum yaa <br>itu
+          sisi komunikasi</p>
+        <p>untuk sisi keuangan <br>jujur bagian ini aku agak canggung membicarakannya sama kam karena aku gk mau kmu
+          merasa kasian terus sama aku,, but aku cuman mau cerita.. <br>
+          jadi semenjak papahku gk ada keuangan sulit untukku karena aku gk bisa selalu minta sama mamaku, klo gk nanti
+          bakalan dibahas dn diungkit terus jadi sulitt yaaa, tapi untungnya pada saat itu aku dapat uang KIP dan
+          anggota yayasan juga jadi lumayan lah untuk pemasukanku, yaa semua itu berjalan sampai smk awal aja, sisanya
+          jalannya agk bepepaci yaaa.
+        </p>
+        <p>kenapa aku sangat terobsesi dengan uang.. karena aku merasa aman kalo aku megang uang, karena semua orang
+          selalu mengancamku dengan tidak memberikan aku uang, atau mengambil barang berhargaku karena itu memakai uang
+          meraka 😔, dan mulai saat itu aku mengusahakan sendiri dan tidak bergantung kepada orang lain bahkan mmaku
+          sendiri.. jujur sakit ya.. tapi yaa gitu dh</p>
+        <p> jadi aku cukup canggung kalo km sering membayari aku makan, membelikan aku sesuatu, atau ngasih aku uang,
+          setengah aku merasa berhutang banyak sama kam, aku berasa kek.. emng pantas aku mendapatkan ini semua? aku
+          takut ngebebanin km <br>jadi.. secukupnya aja ya sayanggku, kecuali pas km begwi ato pas km jdi yg husband
+          ASEK bru aku belanja semaukuu mwehehhe,<br> gk kokk cnda, aku keknya bakalan tetap kerja deh biar bantu bantu
+          km juga nntinya ASEKK jauh bat</p>
+        <p>sampai sini aj gin lah dulu kd sanggup ulun melnjutkan tengangis nangis dh, kna mun mood aku lanjutkan </p>
       </div>
     </div>
   </section>
 
   <!-- ============ 4. ALASAN ============ -->
   <section id="alasan">
-    <h2>Alasan aku sayang kamu</h2>
+    <h2>Dont do it </h2>
     <p class="sub">Ketuk kartunya satu per satu.</p>
     <div class="alasan" id="kartuAlasan"></div>
   </section>
@@ -509,17 +584,15 @@
     const NAMA_KAMU = "Kholida";
     const TANGGAL_JADIAN = "2025-12-06T00:00:00"; // format: TAHUN-BULAN-TANGGAL
     const ALASAN = [
-      "Senyummu membuat hariku lebih ringan.",
-      "Kamu mendengarkan, bahkan saat aku hanya mengeluh.",
+      "Kalo lagi diluar jangan tinggalin aku sendiri",
+      "Kalo aku lagi cerita atau curhat, dengerin dan respon dengan baik",
       "Kamu membuatku ingin jadi orang yang lebih baik.",
-      "Tawamu adalah suara favoritku.",
-      "Bersamamu, rumah itu bukan tempat tapi seseorang.",
-      "Kamu apa adanya, dan itu sudah cukup bagiku."
+      "Minimal tanya perasaan atau keadaanku klo lagi gk baik baik saja.",
+      "jangan maksa aku buat ikut nafsu km",
+      "jangan berubah yaa, klo dari awal km act of service,dll jngn berubah nnti aku kira kamu gk sayang aku."
     ];
     /* ================================================ */
 
-    document.getElementById('dzefry').textContent = NAMA_PACAR;
-    document.getElementById('kholida').textContent = NAMA_KAMU;
     document.getElementById('untukNama').textContent = NAMA_PACAR;
     document.getElementById('ttdNama').textContent = NAMA_KAMU;
 
@@ -550,22 +623,24 @@
       hero.appendChild(s);
     }
 
-    // Buka surat
-    const tombol = document.getElementById('tombolSurat'), surat = document.getElementById('isiSurat');
-    tombol.addEventListener('click', () => {
-      const buka = surat.classList.toggle('buka');
-      tombol.setAttribute('aria-expanded', buka);
-      tombol.textContent = buka ? '✉ Tutup surat' : '✉ Buka surat';
+    // Buka & tutup surat (berlaku untuk semua tombol .amplop)
+    document.querySelectorAll('.amplop').forEach(tombol => {
+      const surat = document.getElementById(tombol.getAttribute('aria-controls'));
+      tombol.addEventListener('click', () => {
+        const buka = surat.classList.toggle('buka');
+        tombol.setAttribute('aria-expanded', String(buka));
+        tombol.textContent = buka ? '✉ Tutup surat' : '✉ Buka surat';
+      });
     });
 
     // Kartu alasan
     const wadah = document.getElementById('kartuAlasan');
     ALASAN.forEach((teks, i) => {
       const k = document.createElement('button');
-      k.textContent = '♥ Alasan ke-' + (i + 1);
+      k.textContent = '♥ rules ke-' + (i + 1);
       k.addEventListener('click', () => {
         const terbuka = k.classList.toggle('terbuka');
-        k.textContent = terbuka ? teks : '♥ Alasan ke-' + (i + 1);
+        k.textContent = terbuka ? teks : '♥ rules ke-' + (i + 1);
       });
       wadah.appendChild(k);
     });
